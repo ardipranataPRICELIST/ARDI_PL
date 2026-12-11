@@ -9,12 +9,12 @@ export const categories = [
 {name:'Paket 2',price:2300000,items:[photo,'100 Foto Edit','Video Cinematic (1.5-2 Menit)','1 Lokasi']},
 {name:'Paket 3',price:2500000,items:[photo,'100 Foto Edit','Video Cinematic (1.5-2 Menit)','2 Lokasi']}]},
 {id:'wedding',name:'Wedding',hours:10,deposit:0.4,description:'Abadikan hari paling bersejarah dalam hidup Anda dengan dokumentasi yang elegan, sinematik, dan penuh makna.',packages:[
-{name:'Paket 1',price:2000000,items:[photo,'250 Foto Edit','Akad + Resepsi','2 Fotografer']},
-{name:'Paket 2',price:3800000,items:[photo,'250 Foto Edit','Wedding Teaser (1.5-2 Menit)','Akad + Resepsi','2 Fotografer','1 Videografer']},
+{name:'Paket 1',price:2200000,items:[photo,'250 Foto Edit','Akad + Resepsi','2 Fotografer']},
+{name:'Paket 2',price:4000000,items:[photo,'250 Foto Edit','Wedding Teaser (1.5-2 Menit)','Akad + Resepsi','2 Fotografer','1 Videografer']},
 {name:'Paket 3',price:4500000,items:[photo,'350 Foto Edit','Wedding Teaser + Wedding Clip (3-4 Menit)','Akad + Resepsi','2 Fotografer','1 Videografer']}]},
 {id:'ulang-tahun',name:'Ulang Tahun',hours:6,deposit:0.5,description:'Abadikan keceriaan dan kebahagiaan di hari spesial dengan dokumentasi yang hidup dan berkesan.',packages:[
-{name:'Paket 1',price:850000,items:[photo,'100 Foto Edit','1 Fotografer']},
-{name:'Paket 2',price:2000000,items:[photo,'100 Foto Edit','Video Highlight (2-4 Menit)','1 Fotografer','1 Videografer']}]},
+{name:'Paket 1',price:900000,items:[photo,'100 Foto Edit','1 Fotografer']},
+{name:'Paket 2',price:2200000,items:[photo,'150 Foto Edit','Video Highlight (3-4 Menit)','1 Fotografer','1 Videografer']}]},
 {id:'wisuda',name:'Wisuda',hours:null,deposit:0.5,description:'Abadikan momen penuh perjuangan dan kebanggaan dengan hasil yang profesional dan berkesan.',packages:[
 {name:'Paket 1 Personal',price:400000,items:[photo,'1 Wisudawan','100 Foto Edit','1 Fotografer']},
 {name:'Paket 2 Family',price:600000,items:[photo,'1 Wisudawan + Keluarga Inti','100 Foto Edit','1 Fotografer']},
