@@ -9,7 +9,7 @@ export const categories = [
 {name:'Paket 2',price:2300000,items:[photo,'100 Foto Edit','Video Cinematic (1.5-2 Menit)','1 Lokasi']},
 {name:'Paket 3',price:2500000,items:[photo,'100 Foto Edit','Video Cinematic (1.5-2 Menit)','2 Lokasi']}]},
 {id:'wedding',name:'Wedding',hours:10,deposit:0.4,description:'Abadikan hari paling bersejarah dalam hidup Anda dengan dokumentasi yang elegan, sinematik, dan penuh makna.',packages:[
-{name:'Paket 1',price:2200000,items:[photo,'250 Foto Edit','Akad + Resepsi','2 Fotografer']},
+{name:'Paket 1',price:2300000,items:[photo,'250 Foto Edit','Akad + Resepsi','2 Fotografer']},
 {name:'Paket 2',price:4000000,items:[photo,'250 Foto Edit','Wedding Teaser (1.5-2 Menit)','Akad + Resepsi','2 Fotografer','1 Videografer']},
 {name:'Paket 3',price:4500000,items:[photo,'350 Foto Edit','Wedding Teaser + Wedding Clip (3-4 Menit)','Akad + Resepsi','2 Fotografer','1 Videografer']}]},
 {id:'ulang-tahun',name:'Ulang Tahun',hours:6,deposit:0.5,description:'Abadikan keceriaan dan kebahagiaan di hari spesial dengan dokumentasi yang hidup dan berkesan.',packages:[
